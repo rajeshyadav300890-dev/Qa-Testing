@@ -1,1 +1,1 @@
-# Qa-Testing
+# Qa-Testing & Manual-Testing
